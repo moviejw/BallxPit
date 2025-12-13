@@ -1,5 +1,8 @@
 package basicmod.util;
 
+import com.megacrit.cardcrawl.actions.AbstractGameAction;
+import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
+
 public class GeneralUtils {
     public static String arrToString(Object[] arr) {
         if (arr == null)

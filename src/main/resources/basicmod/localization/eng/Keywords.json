@@ -1,15 +1,20 @@
 [
   {
-    "PROPER_NAME": "This is displayed in the tooltip.",
+    "PROPER_NAME": "Ball",
     "NAMES": [
-      "these",
-      "are",
-      "detected",
-      "in",
-      "the",
-      "text"
+      "Ball",
+      "ball",
+      "Balls"
     ],
-    "DESCRIPTION": "This is displayed in the tooltip. Spaces should not be used be avoided in NAMES, with the exception of multi-word keywords (see next entry)."
+    "DESCRIPTION": "Shooting a Ball make a orb slot and puts it into that slot. Ball won't be affected by #yFocus."
+  },
+  {
+    "PROPER_NAME": "Shoot",
+    "NAMES": [
+      "Shoot",
+      "Shoots"
+    ],
+    "DESCRIPTION": "Make a orb slot and puts a #yBall into that slot. If you have 10 slots, your first Orb is automatically #yEvoked to make room."
   },
   {
     "PROPER_NAME": "Multiword Keyword",

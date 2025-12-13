@@ -1,12 +1,10 @@
 {
-  "${modID}:OrbID": {
-    "NAME": "Orb Name",
+  "${modID}:BleedBallOrb": {
+    "NAME": "Bleed",
     "DESCRIPTION": [
-      "#yPassive: At the start of your turn, draw #b",
-      " card.",
-      " cards.",
-      " NL #yEvoke: Deal #b",
-      " damage to all enemies."
+      "After you play an #yAttack, apply #b",
+      " #yBleed. ( Max #b",
+      " ) #yBleeding enemies receive #b3% more damage per stack."
     ]
   }
 }

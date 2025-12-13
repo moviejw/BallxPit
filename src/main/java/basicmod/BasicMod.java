@@ -1,10 +1,9 @@
 package basicmod;
 
+import basemod.AutoAdd;
 import basemod.BaseMod;
-import basemod.interfaces.AddAudioSubscriber;
-import basemod.interfaces.EditKeywordsSubscriber;
-import basemod.interfaces.EditStringsSubscriber;
-import basemod.interfaces.PostInitializeSubscriber;
+import basemod.interfaces.*;
+import basicmod.relics.BaseRelic;
 import basicmod.util.GeneralUtils;
 import basicmod.util.KeywordInfo;
 import basicmod.util.Sounds;
@@ -33,6 +32,7 @@ import java.util.*;
 
 @SpireInitializer
 public class BasicMod implements
+        EditRelicsSubscriber,
         EditStringsSubscriber,
         EditKeywordsSubscriber,
         AddAudioSubscriber,
@@ -99,6 +99,18 @@ public class BasicMod implements
                 e.printStackTrace();
             }
         }
+    }
+
+    @Override
+    public void receiveEditRelics() {
+        new AutoAdd(modID)
+                .packageFilter(BaseRelic.class)
+                .any(BaseRelic.class, (info, relic) -> { //Run this code for any classes that extend this class
+                    if (relic.pool != null)
+                        BaseMod.addRelicToCustomPool(relic, relic.pool); //Register a custom character specific relic
+                    else
+                        BaseMod.addRelic(relic, relic.relicType);
+                });
     }
 
     private void loadLocalization(String lang) {
@@ -221,6 +233,9 @@ public class BasicMod implements
     }
     public static String relicPath(String file) {
         return resourcesFolder + "/images/relics/" + file;
+    }
+    public static String orbPath(String file) {
+        return resourcesFolder + "/images/orbs/" + file;
     }
 
     /**
