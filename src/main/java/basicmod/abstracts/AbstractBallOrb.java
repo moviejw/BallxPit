@@ -13,11 +13,11 @@ import static basicmod.BasicMod.ballPath;
 import static basicmod.util.TextureLoader.getTexture;
 
 public abstract class AbstractBallOrb extends AbstractOrb {
-    public static Color mainColor;
-    public static Color subColor;
-    public static Texture mainImg;
-    public static Texture subImg;
-    public static int mixOrder; //0=none, 1=high color, 2=color, 3=med, 4=img, 5=high img
+    public Color mainColor;
+    public Color subColor;
+    public Texture mainImg;
+    public Texture subImg;
+    public int mixOrder; //0=none, 1=high color, 2=color, 3=med, 4=img, 5=high img
 
     public AbstractBallOrb(String name, int level, String orbID, String orbPath) {
         this.ID = orbID;

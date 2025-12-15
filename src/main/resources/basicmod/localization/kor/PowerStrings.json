@@ -8,8 +8,15 @@
   "${modID}:BleedPower": {
     "NAME": "출혈",
     "DESCRIPTIONS": [
-      "공격을 받을 때 중첩마다 #b3% 피해를 더 받습니다. (피해를 #b",
-      "% 더 받습니다)"
+      "공격을 받을 때 피해를 #b",
+      "% 더 받습니다."
+    ]
+  },
+  "${modID}:BurnPower": {
+    "NAME": "화상",
+    "DESCRIPTIONS": [
+      "턴 시작 시 체력을 #b",
+      " 잃습니다."
     ]
   }
 }

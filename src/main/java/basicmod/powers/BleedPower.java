@@ -25,7 +25,7 @@ public class BleedPower extends BasePower {
     @Override
     public float atDamageReceive(float damage, DamageInfo.DamageType type) {
         if (type == DamageInfo.DamageType.NORMAL) {
-            float multiple = 1f + 0.03f * this.amount;
+            float multiple = 1f + 0.02f * this.amount;
             return damage * multiple;
         }
         return damage;

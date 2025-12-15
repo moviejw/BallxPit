@@ -2,7 +2,10 @@ package basicmod.abstracts;
 
 import basemod.abstracts.CustomSavable;
 import basicmod.relics.BaseRelic;
+import com.google.gson.reflect.TypeToken;
 import com.megacrit.cardcrawl.helpers.PowerTip;
+
+import java.lang.reflect.Type;
 
 import static basicmod.BasicMod.*;
 
@@ -22,5 +25,11 @@ public abstract class AbstractBallRelic extends BaseRelic implements CustomSavab
 
     public void onLoad(Integer level) {
         if (level != null) this.level = level;
+    }
+
+    @Override
+    public Type savedType()
+    {
+        return new TypeToken<Integer>(){}.getType();
     }
 }

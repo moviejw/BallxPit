@@ -39,13 +39,8 @@ public class BleedBallOrb extends AbstractBallOrb {
     @Override
     public void onUseCard(AbstractCard card, AbstractCreature target) {
         if (card.type != AbstractCard.CardType.ATTACK) return;
-        if (card.target == AbstractCard.CardTarget.ENEMY || card.target == AbstractCard.CardTarget.SELF_AND_ENEMY) {
-            atb(new ApplyPowerAction(target, Wiz.p(), new BleedPower(target, 1)));
-        }
-        else if (card.target == AbstractCard.CardTarget.ALL_ENEMY) {
-            AbstractMonster m = AbstractDungeon.getRandomMonster();
-            atb(new ApplyPowerAction(m, Wiz.p(), new BleedPower(m, 1)));
-        }
+        AbstractMonster m = AbstractDungeon.getRandomMonster();
+        atb(new ApplyPowerAction(m, Wiz.p(), new BleedPower(m, 1)));
     }
 
     @Override

@@ -5,5 +5,19 @@
     "DESCRIPTIONS": [
       "전투 시작 시 #g${modID}:레벨 #g%d #y출혈 #y${modID}:볼을 #b1 번 발사합니다."
     ]
+  },
+  "${modID}:BurnBall": {
+    "NAME": "화상",
+    "FLAVOR": "Flavor text displayed in detailed relic view.",
+    "DESCRIPTIONS": [
+      "전투 시작 시 #g${modID}:레벨 #g%d #y화상 #y${modID}:볼을 #b1 번 발사합니다."
+    ]
+  },
+  "${modID}:BroodMotherBall": {
+    "NAME": "무리어미",
+    "FLAVOR": "Flavor text displayed in detailed relic view.",
+    "DESCRIPTIONS": [
+      "전투 시작 시 #g${modID}:레벨 #g%d #y무리어미 #y${modID}:볼을 #b1 번 발사합니다."
+    ]
   }
 }
