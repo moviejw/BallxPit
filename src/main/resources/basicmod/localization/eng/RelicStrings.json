@@ -3,7 +3,7 @@
     "NAME": "Bleed",
     "FLAVOR": "Flavor text displayed in detailed relic view.",
     "DESCRIPTIONS": [
-      "At the start of each combat, #y${modID}:Shoot #b1 #yBleed ${modID}:Ball."
+      "At the start of each combat, #yShoot #b1 #g${modID}:Level #g%d #yBleed #y${modID}:Ball."
     ]
   }
 }

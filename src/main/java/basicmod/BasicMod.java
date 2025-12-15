@@ -234,8 +234,8 @@ public class BasicMod implements
     public static String relicPath(String file) {
         return resourcesFolder + "/images/relics/" + file;
     }
-    public static String orbPath(String file) {
-        return resourcesFolder + "/images/orbs/" + file;
+    public static String ballPath(String file) {
+        return resourcesFolder + "/images/balls/" + file;
     }
 
     /**

@@ -1,0 +1,36 @@
+[
+  {
+    "PROPER_NAME": "볼",
+    "NAMES": [
+      "볼",
+      "볼을"
+    ],
+    "DESCRIPTION": "볼을 발사하면 구체 슬롯을 만들고 넣습니다. 볼은 #y밀집 의 영향을 받지 않습니다."
+  },
+  {
+    "PROPER_NAME": "레벨",
+    "NAMES": [
+      "레벨",
+      "레벨을",
+      "레벨이"
+    ],
+    "DESCRIPTION": "레벨은 #y볼 의 능력에 영향을 줍니다. 레벨 3 볼 두 개를 융합하거나 진화시킬 수 있습니다."
+  },
+  {
+    "PROPER_NAME": "Multiword Keyword",
+    "NAMES": [
+      "multiword keyword",
+      "multiword_keyword",
+      "multiword_keywords"
+    ],
+    "DESCRIPTION": "Make sure the first element in NAMES has no underscores. The rest should use _ in the place of spaces. In card text, you'll use the underscore versions."
+  },
+  {
+    "PROPER_NAME": "Pink",
+    "NAMES": [
+      "pink"
+    ],
+    "DESCRIPTION": "Using the COLOR field, this keyword is colored pink instead of the normal keyword color.",
+    "COLOR": "fc83da"
+  }
+]

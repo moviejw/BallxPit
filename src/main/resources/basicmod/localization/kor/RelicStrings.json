@@ -1,0 +1,9 @@
+{
+  "${modID}:BleedBall": {
+    "NAME": "출혈",
+    "FLAVOR": "Flavor text displayed in detailed relic view.",
+    "DESCRIPTIONS": [
+      "전투 시작 시 #g${modID}:레벨 #g%d #y출혈 #y${modID}:볼을 #b1 번 발사합니다."
+    ]
+  }
+}

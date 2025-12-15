@@ -4,5 +4,12 @@
     "DESCRIPTIONS": [
       "You are Very Cool and Strong."
     ]
+  },
+  "${modID}:BleedPower": {
+    "NAME": "Bleed",
+    "DESCRIPTIONS": [
+      "Bleeding creatures take #b3% more damage from Attacks per stack. (take #b",
+      "% more damage)"
+    ]
   }
 }
