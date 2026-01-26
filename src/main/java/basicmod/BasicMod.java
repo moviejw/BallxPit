@@ -4,6 +4,8 @@ import basemod.AutoAdd;
 import basemod.BaseMod;
 import basemod.interfaces.*;
 import basicmod.relics.BaseRelic;
+import basicmod.rewards.BallRewardType;
+import basicmod.rewards.FusionReactorReward;
 import basicmod.util.GeneralUtils;
 import basicmod.util.KeywordInfo;
 import basicmod.util.Sounds;
@@ -21,6 +23,7 @@ import com.evacipated.cardcrawl.modthespire.lib.SpireInitializer;
 import com.google.gson.Gson;
 import com.megacrit.cardcrawl.core.Settings;
 import com.megacrit.cardcrawl.localization.*;
+import com.megacrit.cardcrawl.rewards.RewardSave;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import org.scannotation.AnnotationDB;
@@ -69,6 +72,14 @@ public class BasicMod implements
         //If you want to set up a config panel, that will be done here.
         //You can find information about this on the BaseMod wiki page "Mod Config and Panel".
         BaseMod.registerModBadge(badgeTexture, info.Name, GeneralUtils.arrToString(info.Authors), info.Description, null);
+
+        BaseMod.registerCustomReward(BallRewardType.REACTOR,
+                (rewardSave) -> {
+                    return new FusionReactorReward();
+                },
+                (customReward) -> {
+                    return new RewardSave(customReward.type.toString(), null);
+                });
     }
 
     /*----------Localization----------*/

@@ -27,7 +27,7 @@ public class BurnPower extends BasePower {
     public void atStartOfTurn() {
         if (AbstractDungeon.getCurrRoom().phase == AbstractRoom.RoomPhase.COMBAT && !AbstractDungeon.getMonsters().areMonstersBasicallyDead()) {
             this.flashWithoutSound();
-            this.addToBot(new PoisonLoseHpAction(this.owner, this.source, (int)Math.floor((double) this.amount / 2), AbstractGameAction.AttackEffect.POISON));
+            this.addToBot(new PoisonLoseHpAction(this.owner, this.source, (int)Math.floor((double) this.amount / 2), AbstractGameAction.AttackEffect.FIRE));
         }
     }
 

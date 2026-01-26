@@ -1,5 +1,6 @@
 package basicmod.relics;
 
+import basicmod.abstracts.AbstractBallOrb;
 import basicmod.abstracts.AbstractBallRelic;
 import basicmod.orbs.BleedBallOrb;
 import com.megacrit.cardcrawl.dungeons.AbstractDungeon;
@@ -18,12 +19,12 @@ public class BleedBall extends AbstractBallRelic {
     }
 
     @Override
-    public void atPreBattle() {
-        AbstractDungeon.player.channelOrb(new BleedBallOrb(this.level));
+    public String getUpdatedDescription() {
+        return String.format(DESCRIPTIONS[0], this.level);
     }
 
     @Override
-    public String getUpdatedDescription() {
-        return String.format(DESCRIPTIONS[0], this.level);
+    public AbstractBallOrb getOrb(int level) {
+        return new BleedBallOrb(level);
     }
 }

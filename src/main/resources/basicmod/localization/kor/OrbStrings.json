@@ -15,12 +15,28 @@
       " 중첩 ) #y화상 상태인 적은 턴 시작 시 중첩의 절반만큼 체력을 잃습니다."
     ]
   },
-  "${modID}:BroodMotherOrb": {
+  "${modID}:BroodMotherBallOrb": {
     "NAME": "무리어미",
     "DESCRIPTION": [
       "공격할 때마다, #b",
-      " % 확률로 #y단도 를 #b",
+      "% 확률로 #y단도 를 #b",
       " 장 얻습니다."
+    ]
+  },
+  "${modID}:EarthquakeBallOrb": {
+    "NAME": "지진",
+    "DESCRIPTION": [
+      "턴 종료 시 적 전체에게 피해를 #b",
+      " 줍니다."
+    ]
+  },
+  "${modID}:EggSacBallOrb": {
+    "NAME": "알주머니",
+    "DESCRIPTION": [
+      "처음으로 공격하면 #y단도 를 #b",
+      " 장 얻습니다. ( 쿨타임 #b",
+      " / #b",
+      " 턴 )"
     ]
   }
 }

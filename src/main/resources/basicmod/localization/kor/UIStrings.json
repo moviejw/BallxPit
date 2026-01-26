@@ -1,16 +1,23 @@
 {
-  "${modID}:Example": {
+  "${modID}:BallRewardLink": {
     "TEXT": [
-      "This is",
-      "an array of Strings."
-    ],
-    "EXTRA_TEXT": [
-      "This is another",
-      "array of Strings."
-    ],
-    "TEXT_DICT": {
-      "This": "Contains pairs of Strings, used to get values based on keys.",
-      "This is a key": "This is a value."
-    }
+      "연결됨",
+      "해당 보상을 획득할 시 ",
+      "볼 보상",
+      "은 사라집니다.",
+      "카드 보상"
+    ]
+  },
+  "${modID}:RandomBallReward": {
+    "TEXT": [
+      "볼 획득",
+      "볼을 선택하십시오"
+    ]
+  },
+  "${modID}:FusionReactorReward": {
+    "TEXT": [
+      "융합 원자로 획득",
+      "원자로를 사용하십시오"
+    ]
   }
 }

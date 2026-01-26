@@ -8,5 +8,17 @@
       "If you need to use it for stuff.",
       "Blizzard is a good example for this."
     ]
+  },
+  "${modID}:FissionChoiceCard": {
+    "NAME": "분열",
+    "DESCRIPTION": "${modID}:볼 ${modID}:레벨을 무작위로 3번 강화합니다. NL 강화할 ${modID}:볼이 없다면 골드를 75 얻습니다."
+  },
+  "${modID}:FusionChoiceCard": {
+    "NAME": "융합",
+    "DESCRIPTION": "${modID}:레벨 3 ${modID}:볼 두 개를 융합시킵니다."
+  },
+  "${modID}:EvolutionChoiceCard": {
+    "NAME": "진화",
+    "DESCRIPTION": "${modID}:레벨 3 ${modID}:볼 두 개를 진화시킵니다."
   }
 }

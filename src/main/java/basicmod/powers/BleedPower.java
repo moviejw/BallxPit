@@ -33,6 +33,6 @@ public class BleedPower extends BasePower {
 
     @Override
     public void updateDescription() {
-        this.description = DESCRIPTIONS[0] + amount * 3 + DESCRIPTIONS[1];
+        this.description = DESCRIPTIONS[0] + amount * 2 + DESCRIPTIONS[1];
     }
 }
